@@ -1,0 +1,199 @@
+{
+ "contact": {
+  "phone": "01013380843",
+  "wa": "https://wa.me/201013380843",
+  "email": "ammaradel99999@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/ammar-adel-822127434/",
+  "github": "https://github.com/ammaradel99999-source?tab=repositories",
+  "hf": "https://huggingface.co/ammaradel99999",
+  "cv": "Ammar_Adel_CV.pdf"
+ },
+ "projects": [
+  {
+   "en": "Bank Term Deposit Prediction",
+   "ar": "توقّع اشتراك العملاء في الودائع البنكية",
+   "d_en": "Compared 13 models and built leakage-free stacking ensembles with SMOTE analysis. Deployed as a live Gradio app.",
+   "d_ar": "قارنت 13 موديل وبنيت نماذج stacking بدون تسريب بيانات مع تحليل SMOTE. المشروع منشور كتطبيق Gradio شغّال.",
+   "tags": [
+    "scikit-learn",
+    "XGBoost",
+    "LightGBM",
+    "Gradio"
+   ],
+   "demo": "https://huggingface.co/spaces/ammaradel99999/bank-deposit-prediction",
+   "code": "https://github.com/ammaradel99999-source?tab=repositories"
+  },
+  {
+   "en": "Water Potability Prediction",
+   "ar": "توقّع صلاحية المياه للشرب",
+   "d_en": "Classifier on 3,276 samples reaching 67–68% accuracy against a 61% baseline. Shows how SMOTE before the split inflates scores.",
+   "d_ar": "موديل على 3,276 عينة وصل لدقة 67–68% مقابل 61% كأساس. وبيّنت إزاي SMOTE قبل التقسيم بيضخّم النتائج.",
+   "tags": [
+    "Pipelines",
+    "Extra Trees",
+    "Ensembles",
+    "Gradio"
+   ],
+   "demo": "https://huggingface.co/spaces/ammaradel99999/Water-Potability-Predictor",
+   "code": "https://github.com/ammaradel99999-source?tab=repositories"
+  },
+  {
+   "en": "Healthcare Service Chatbot",
+   "ar": "شات بوت الخدمات الصحية",
+   "d_en": "NLP chatbot that analyzes symptoms and suggests treatments. Comes with a web portal to search medicine names, availability and prices.",
+   "d_ar": "شات بوت NLP بيحلل الأعراض ويقترح العلاج، ومعاه بوابة ويب للبحث عن الأدوية وتوافرها وأسعارها.",
+   "tags": [
+    "Python",
+    "NLP",
+    "Web"
+   ],
+   "code": "https://github.com/ammaradel99999-source?tab=repositories"
+  },
+  {
+   "en": "License Plate Recognition",
+   "ar": "التعرّف على لوحات السيارات",
+   "d_en": "YOLOv8 finds the plate, EasyOCR reads it. A fully automated pipeline from raw photo to extracted number.",
+   "d_ar": "YOLOv8 بيكتشف اللوحة وEasyOCR بيقرأها. خط معالجة أوتوماتيك من الصورة الخام لرقم اللوحة.",
+   "tags": [
+    "YOLOv8",
+    "EasyOCR",
+    "OpenCV"
+   ],
+   "code": "https://github.com/ammaradel99999-source?tab=repositories"
+  },
+  {
+   "en": "Cats vs Dogs Classifier",
+   "ar": "تصنيف صور القطط والكلاب",
+   "d_en": "Transfer learning on VGG16 for image classification. Higher accuracy with much shorter training time.",
+   "d_ar": "استخدمت transfer learning على VGG16 لتصنيف الصور. دقة أعلى ووقت تدريب أقل بكتير.",
+   "tags": [
+    "TensorFlow",
+    "VGG16",
+    "CNN"
+   ],
+   "code": "https://github.com/ammaradel99999-source?tab=repositories"
+  },
+  {
+   "en": "Speech Recognition",
+   "ar": "التعرّف على الكلام",
+   "d_en": "Speech-to-text with OpenAI Whisper Large for accurate audio transcription.",
+   "d_ar": "تحويل الصوت لنص باستخدام Whisper Large من OpenAI بدقة عالية في التفريغ.",
+   "tags": [
+    "Whisper",
+    "Python",
+    "Audio"
+   ],
+   "code": "https://github.com/ammaradel99999-source?tab=repositories"
+  },
+  {
+   "en": "Face Detection",
+   "ar": "اكتشاف الوجوه",
+   "d_en": "Multi-face detection with OpenCV Haar Cascades, using grayscale conversion to sharpen localization.",
+   "d_ar": "اكتشاف عدة وجوه بـ OpenCV وHaar Cascade مع تحويل الصورة لرمادي لتحسين تحديد المكان.",
+   "tags": [
+    "OpenCV",
+    "Haar Cascade"
+   ],
+   "code": "https://github.com/ammaradel99999-source?tab=repositories"
+  }
+ ],
+ "skills": [
+  "Python",
+  "Pandas",
+  "NumPy",
+  "SQL",
+  "scikit-learn",
+  "TensorFlow",
+  "XGBoost",
+  "LightGBM",
+  "CatBoost",
+  "SMOTE",
+  "Ensembles",
+  "YOLOv8",
+  "OpenCV",
+  "EasyOCR",
+  "Whisper",
+  "NLP",
+  "Gradio",
+  "Hugging Face",
+  "Git",
+  "JavaScript"
+ ],
+ "exp": [
+  {
+   "y": "ECG",
+   "en": "Machine Learning for Data Analysis Training",
+   "ar": "تدريب تعلّم الآلة لتحليل البيانات",
+   "o": "ECG",
+   "t_en": "1 month",
+   "t_ar": "شهر",
+   "x_en": "Applied machine learning techniques to analyze and interpret data.",
+   "x_ar": "طبّقت تقنيات تعلّم الآلة لتحليل البيانات وتفسيرها."
+  },
+  {
+   "y": "Lancer",
+   "en": "Freelance Front-End Developer",
+   "ar": "مطوّر واجهات مستقل",
+   "o": "Lancer",
+   "t_en": "1 year",
+   "t_ar": "سنة",
+   "x_en": "Built responsive components with HTML, CSS, Bootstrap and JavaScript for multiple clients.",
+   "x_ar": "بنيت مكوّنات متجاوبة بـ HTML وCSS وBootstrap وJavaScript لعدة عملاء."
+  },
+  {
+   "y": "Giza",
+   "en": "IT Support",
+   "ar": "دعم فني",
+   "o": "Information Technology Center, Giza Security Directorate",
+   "t_en": "1.5 years",
+   "t_ar": "سنة ونصف",
+   "x_en": "First- and second-line support, plus user administration with Active Directory and Office 365.",
+   "x_ar": "دعم فني من المستوى الأول والثاني، وإدارة المستخدمين بـ Active Directory وOffice 365."
+  },
+  {
+   "y": "Hotel",
+   "en": "Help Desk Specialist",
+   "ar": "أخصائي Help Desk",
+   "o": "Jewel Hotel",
+   "t_en": "1 year",
+   "t_ar": "سنة",
+   "x_en": "First-line support for hardware, software and network issues, tracked to resolution.",
+   "x_ar": "دعم من المستوى الأول للهاردوير والسوفتوير والشبكات مع متابعة التذاكر لحد الحل."
+  }
+ ],
+ "edu": [
+  {
+   "y": "2024",
+   "en": "B.Sc. Computer Science & Information Technology",
+   "ar": "بكالوريوس علوم الحاسب وتكنولوجيا المعلومات",
+   "o_en": "Modern Academy, Maadi · Grade: Good",
+   "o_ar": "أكاديمية المعادي · التقدير: جيد"
+  }
+ ],
+ "certs": [
+  {
+   "hl": 0,
+   "y": "NTI",
+   "en": "Machine Learning for Data Analysis",
+   "ar": "تعلّم الآلة لتحليل البيانات",
+   "o_en": "National Telecommunication Institute (NTI), Ministry of Communications and IT",
+   "o_ar": "المعهد القومي للاتصالات (NTI)، وزارة الاتصالات وتكنولوجيا المعلومات",
+   "s_en": "Training program, in progress",
+   "s_ar": "برنامج تدريبي، جاري الدراسة"
+  },
+  {
+   "y": "AI",
+   "en": "AI Certification",
+   "ar": "شهادة الذكاء الاصطناعي",
+   "o_en": "Amit Learning, Nasr City",
+   "o_ar": "أميت ليرنينج، مدينة نصر"
+  },
+  {
+   "y": "CCNA · MCSA",
+   "en": "CCNA and MCSA",
+   "ar": "شهادتا CCNA وMCSA",
+   "o_en": "Networking and Windows Server certifications",
+   "o_ar": "شهادات الشبكات وويندوز سيرفر"
+  }
+ ]
+}
